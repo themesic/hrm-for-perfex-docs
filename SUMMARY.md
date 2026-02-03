@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-* [Introduction](README.md)
+* [📚 Introduction](README.md)
 * [📦 Installation & Activation](installation.md)
 * [🔐 Permissions](permissions.md)
 
@@ -29,7 +29,7 @@
 * [📁 HR Documents](hr-documents.md)
 * [🎫 HR Helpdesk](hr-helpdesk.md)
 * [💻 Assets](assets.md)
-* [❓ Policies & Q&A](policies-qa.md)
+* [❓ Policies & Q\&A](policies-qa.md)
 * [👋 Layoff Management](layoff-management.md)
 
 ## Organization
